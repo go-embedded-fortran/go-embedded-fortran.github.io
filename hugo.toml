@@ -115,7 +115,7 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   what = "<code>rt</code> against gfortran 15.2.0, byte for byte (formats times values, including &plusmn;0, denormals, infinities, NaN, field overflow and errors with <code>iostat</code>). The 39 others are in documented classes: 26 are <code>EN</code> with many digits, 13 are input corner cases. 0 are unexplained."
 [[params.measured]]
   name = "277 of 3151 gfortran.dg run tests identical"
-  what = "<code>eval</code> at v0.39.0, which runs complex scalars and arrays since v0.38.0 and v0.39.0 (271 at v0.38.0). <a href=\"https://go-embedded-fortran.github.io/docs/status/\">Status</a>."
+  what = "<code>eval</code> at v0.39.0, which runs complex scalars and arrays since v0.38.0 and v0.39.0 (271 at v0.38.0). <a href=\"https://go-embedded-fortran.github.io/docs/\">Docs</a>."
 [[params.measured]]
   name = "14 of 14 golden programs"
   what = "<code>eval</code> runs all 14 golden programs of <code>testdata/programs</code> and each is byte-identical to its golden: stdout, stderr and exit status."
