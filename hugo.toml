@@ -91,7 +91,7 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   id    = "M3"
   name  = "Back end"
   state = "in progress"
-  what  = "As the gate decides: A, a closure compiler over the typed tree, or B, lowering to go-embedded-c's IR. The status table lists it as planned; the package <code>eval</code> is the seed of M3-A and grows in parts (v0.11.0 to v0.16.0: kinds and control flow, procedures, modules and characters, arrays, substrings and internal files, derived types). Not yet: type extension, <code>select type</code> and dynamic dispatch, pointer components, character arrays, <code>read</code> from a unit, complex variables, optional arguments."
+  what  = "As the gate decides: A, a closure compiler over the typed tree, or B, lowering to go-embedded-c's IR. The status table lists it as planned; the package <code>eval</code> is the seed of M3-A and grows in parts (v0.11.0 to v0.16.0: kinds and control flow, procedures, modules and characters, arrays, substrings and internal files, derived types). Not yet: type extension, <code>select type</code> and dynamic dispatch, pointer components, character arrays, <code>read</code> from a unit, complex components, optional arguments."
 [[params.milestones]]
   id    = "M4"
   name  = "Runtime"
@@ -113,6 +113,9 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
 [[params.measured]]
   name = "71 096 of 71 135 I/O cases identical"
   what = "<code>rt</code> against gfortran 15.2.0, byte for byte (formats times values, including &plusmn;0, denormals, infinities, NaN, field overflow and errors with <code>iostat</code>). The 39 others are in documented classes: 26 are <code>EN</code> with many digits, 13 are input corner cases. 0 are unexplained."
+[[params.measured]]
+  name = "277 of 3151 gfortran.dg run tests identical"
+  what = "<code>eval</code> at v0.39.0, which runs complex scalars and arrays since v0.38.0 and v0.39.0 (271 at v0.38.0). <a href=\"https://go-embedded-fortran.github.io/docs/status/\">Status</a>."
 [[params.measured]]
   name = "14 of 14 golden programs"
   what = "<code>eval</code> runs all 14 golden programs of <code>testdata/programs</code> and each is byte-identical to its golden: stdout, stderr and exit status."
