@@ -114,8 +114,8 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap', '404']
   name = "71 096 of 71 135 I/O cases identical"
   what = "<code>rt</code> against gfortran 15.2.0, byte for byte (formats times values, including &plusmn;0, denormals, infinities, NaN, field overflow and errors with <code>iostat</code>). The 39 others are in documented classes: 26 are <code>EN</code> with many digits, 13 are input corner cases. 0 are unexplained."
 [[params.measured]]
-  name = "294 of 3151 gfortran.dg run tests identical"
-  what = "<code>eval</code> at v0.41.0, which runs allocatable variables of derived type (284 at v0.40.0). <a href=\"https://go-embedded-fortran.github.io/docs/\">Docs</a>."
+  name = "295 of 3151 gfortran.dg run tests identical"
+  what = "<code>eval</code> at v0.42.0, which runs dummy arrays of derived type (294 at v0.41.0). <a href=\"https://go-embedded-fortran.github.io/docs/\">Docs</a>."
 [[params.measured]]
   name = "14 of 14 golden programs"
   what = "<code>eval</code> runs all 14 golden programs of <code>testdata/programs</code> and each is byte-identical to its golden: stdout, stderr and exit status."
